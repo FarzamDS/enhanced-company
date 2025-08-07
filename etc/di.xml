@@ -1,0 +1,14 @@
+<!--
+ * di.xml
+ *
+ * @package Shop
+ * @author Shop Development Team
+ * @copyright Copyright (c) 2025 Shop. All rights reserved.
+ -->
+
+<?xml version="1.0"?>
+<?xml version="1.0"?>
+<config xmlns:xsi="http:
+    <preference for="Magento\Company\Model\CompanySuperUserGet" 
+        type="DS\Company\Model\CompanySuperUserGet" /> <!-- Configuration section -->
+</config>

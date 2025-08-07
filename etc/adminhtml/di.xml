@@ -1,0 +1,16 @@
+<!--
+ * di.xml
+ *
+ * @package Shop
+ * @author Shop Development Team
+ * @copyright Copyright (c) 2025 Shop. All rights reserved.
+ -->
+
+<?xml version="1.0"?>
+<?xml version="1.0"?>
+<config xmlns:xsi="http:
+    <preference for="Magento\Company\Model\Company\DataProvider" 
+        type="DS\Company\Model\Company\DataProvider" /> <!-- Configuration section -->
+    <preference for="Magento\Company\Model\ResourceModel\Company\Grid\Collection" 
+        type="DS\Company\Model\ResourceModel\Company\Grid\Collection" />
+</config>
